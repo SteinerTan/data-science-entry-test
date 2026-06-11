@@ -5,7 +5,7 @@ class Car:  #Name is car, class is class
     - Initialize these attributes in the __init__ method
     - Add a method named describe_car() that prints information about the car as "Year Make Model"
     """
-    def __init__(self,make,model,year):     #Initialize class - Explain what attributes and values are assigned  (To find out what is self)
+    def __init__(self,make,model,year):     #Initialize class - Explain what attributes and values are assigned  
         self.make = make   #Attribute 1
         self.model = model
         self.year = year
